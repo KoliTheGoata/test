@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Character Lab",
+  "description": "An OMORI-inspired 2D pixel-art character generator and movement demo featuring modular proportions, 24 hairstyles, 3 tracksuit styles, and a lung stamina gauge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
